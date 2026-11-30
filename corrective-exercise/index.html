@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
+<html lang="fa" dir="rtl" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f5">
+  <meta name="theme-color" content="#191a16">
   <title>حرکات اصلاحی در ساری | مرکز تخصصی حرکات اصلاحی پروا</title>
   <meta name="description" content="برنامه‌های فردی حرکات اصلاحی در پروا برای بهبود الگوهای حرکتی، کنترل وضعیت بدن و تعادل.">
   <link rel="canonical" href="https://parvarehab.github.io/corrective-exercise/">
@@ -16,6 +16,7 @@
   <meta property="og:url" content="https://parvarehab.github.io/corrective-exercise/">
   <meta property="og:image" content="https://parvarehab.github.io/assets/parva-logo.jpg">
   <link rel="icon" href="/assets/parva-logo.jpg" type="image/jpeg">
+  <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body class="page-corrective-exercise">
@@ -35,6 +36,11 @@
       </nav>
       <div class="header-actions">
         <a class="language-switch" href="/en/corrective-exercise/" lang="en" hreflang="en">English</a>
+        <button class="theme-toggle" type="button" hidden
+          data-light-label="حالت روشن" data-dark-label="حالت تیره">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">حالت روشن</span>
+        </button>
         <details class="mobile-nav">
           <summary>منو</summary>
           <nav aria-label="منوی اصلی">
@@ -51,14 +57,16 @@
 
   <main id="content" tabindex="-1">
 
-<section class="wrap inner-hero">
-  <div class="inner-copy">
-    <p class="location-line">ساری، مازندران</p>
-    <h1>حرکات اصلاحی</h1>
-    <p class="lead">تمرین از نیاز و هدف شما شروع می‌شود. متخصصان پروا وضعیت بدن، الگوهای حرکتی و محدودیت‌های عملکردی را بررسی می‌کنند تا تمرین‌ها را متناسب با زندگی روزمره یا ورزش شما طراحی کنند.</p>
-  </div>
-  <div class="inner-photo"><img src="/assets/photos/movement-studio.webp" width="750" height="1000" alt="آینه و دیوار فضای تمرین پروا" fetchpriority="high"></div>
-</section>
+<div class="hero-shell">
+  <section class="wrap inner-hero">
+    <div class="inner-copy">
+      <p class="location-line">ساری، مازندران</p>
+      <h1>حرکات اصلاحی</h1>
+      <p class="lead">تمرین از نیاز و هدف شما شروع می‌شود. متخصصان پروا وضعیت بدن، الگوهای حرکتی و محدودیت‌های عملکردی را بررسی می‌کنند تا تمرین‌ها را متناسب با زندگی روزمره یا ورزش شما طراحی کنند.</p>
+    </div>
+    <div class="inner-photo"><img class="site-photo" src="/assets/photos/movement-studio.webp" width="750" height="1000" alt="آینه و دیوار فضای تمرین پروا" fetchpriority="high"></div>
+  </section>
+</div>
 <section class="wrap section">
   <div class="section-heading"><h2>برنامه برای چه نیازهایی طراحی می‌شود؟</h2></div>
   <div class="detail-grid">

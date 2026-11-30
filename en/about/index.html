@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f5">
+  <meta name="theme-color" content="#191a16">
   <title>The Parva team and training space | Parva</title>
   <meta name="description" content="Meet Taha Qasemi and Javad Karimi and see the training space at Parva in Sari.">
   <link rel="canonical" href="https://parvarehab.github.io/en/about/">
@@ -16,6 +16,7 @@
   <meta property="og:url" content="https://parvarehab.github.io/en/about/">
   <meta property="og:image" content="https://parvarehab.github.io/assets/parva-logo.jpg">
   <link rel="icon" href="/assets/parva-logo.jpg" type="image/jpeg">
+  <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body class="page-about">
@@ -35,6 +36,11 @@
       </nav>
       <div class="header-actions">
         <a class="language-switch" href="/about/" lang="fa" hreflang="fa">فارسی</a>
+        <button class="theme-toggle" type="button" hidden
+          data-light-label="Light mode" data-dark-label="Dark mode">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">Light mode</span>
+        </button>
         <details class="mobile-nav">
           <summary>Menu</summary>
           <nav aria-label="Main navigation">
@@ -51,23 +57,25 @@
 
   <main id="content" tabindex="-1">
 
-<section class="wrap inner-hero">
-  <div class="inner-copy">
-    <p class="location-line">Sari, Mazandaran</p>
-    <h1>The people and space at Parva</h1>
-    <p class="lead">Parva in Sari offers individualized exercise programs for movement quality, physical conditioning and return to sport. Assessment findings and each person’s goals help guide the program.</p>
-  </div>
-  <div class="inner-photo"><img src="/assets/photos/training-studio.webp" width="877" height="1150" alt="Open training area and equipment at Parva" fetchpriority="high"></div>
-</section>
+<div class="hero-shell">
+  <section class="wrap inner-hero">
+    <div class="inner-copy">
+      <p class="location-line">Sari, Mazandaran</p>
+      <h1>The people and space at Parva</h1>
+      <p class="lead">Parva in Sari offers individualized exercise programs for movement quality, physical conditioning and return to sport. Assessment findings and each person’s goals help guide the program.</p>
+    </div>
+    <div class="inner-photo"><img class="site-photo" src="/assets/photos/training-studio.webp" width="877" height="1150" alt="Open training area and equipment at Parva" fetchpriority="high"></div>
+  </section>
+</div>
 <section class="wrap section">
   <div class="section-heading"><h2>Meet the team</h2></div>
   <div class="team-grid">
     <article class="profile">
-      <div class="profile-photo"><img src="/assets/photos/taha-qasemi.webp" width="745" height="1280" alt="Taha Qasemi" loading="lazy" decoding="async"></div>
+      <div class="profile-photo"><img class="site-photo" src="/assets/photos/taha-qasemi.webp" width="745" height="1280" alt="Taha Qasemi" loading="lazy" decoding="async"></div>
       <div class="profile-copy"><h3>Taha Qasemi</h3><p>Founder, Director and Specialist</p></div>
     </article>
     <article class="profile">
-      <div class="profile-photo"><img src="/assets/photos/javad-karimi.webp" width="729" height="1280" alt="Javad Karimi" loading="lazy" decoding="async"></div>
+      <div class="profile-photo"><img class="site-photo" src="/assets/photos/javad-karimi.webp" width="729" height="1280" alt="Javad Karimi" loading="lazy" decoding="async"></div>
       <div class="profile-copy"><h3>Javad Karimi</h3><p>Coach and Specialist</p></div>
     </article>
   </div>
@@ -75,11 +83,11 @@
 <section class="wrap section">
   <div class="section-heading"><h2>Inside Parva</h2><p>See the training floor, equipment and rooms you’ll find at the center.</p></div>
   <div class="facility-gallery">
-    <figure><img src="/assets/photos/training-floor.webp" width="675" height="900" alt="Parva’s training floor and exercise equipment" loading="lazy" decoding="async"><figcaption>Parva’s training floor</figcaption></figure>
-    <figure><img src="/assets/photos/training-studio.webp" width="877" height="1150" alt="Open training area and equipment at Parva" loading="lazy" decoding="async"><figcaption>Training space and equipment</figcaption></figure>
-    <figure><img src="/assets/photos/training-space.webp" width="640" height="900" alt="Functional training area at Parva" loading="lazy" decoding="async"><figcaption>Another view of the training floor</figcaption></figure>
-    <figure><img src="/assets/photos/consultation-room.webp" width="675" height="900" alt="Parva’s consultation room with a desk and chairs" loading="lazy" decoding="async"><figcaption>Consultation room</figcaption></figure>
-    <figure><img src="/assets/photos/office.webp" width="675" height="900" alt="A desk and seating in one of the rooms at Parva" loading="lazy" decoding="async"><figcaption>Office and seating</figcaption></figure>
+    <figure><img class="site-photo" src="/assets/photos/training-floor.webp" width="675" height="900" alt="Parva’s training floor and exercise equipment" loading="lazy" decoding="async"><figcaption>Parva’s training floor</figcaption></figure>
+    <figure><img class="site-photo" src="/assets/photos/training-studio.webp" width="877" height="1150" alt="Open training area and equipment at Parva" loading="lazy" decoding="async"><figcaption>Training space and equipment</figcaption></figure>
+    <figure><img class="site-photo" src="/assets/photos/training-space.webp" width="640" height="900" alt="Functional training area at Parva" loading="lazy" decoding="async"><figcaption>Another view of the training floor</figcaption></figure>
+    <figure><img class="site-photo" src="/assets/photos/consultation-room.webp" width="675" height="900" alt="Parva’s consultation room with a desk and chairs" loading="lazy" decoding="async"><figcaption>Consultation room</figcaption></figure>
+    <figure><img class="site-photo" src="/assets/photos/office.webp" width="675" height="900" alt="A desk and seating in one of the rooms at Parva" loading="lazy" decoding="async"><figcaption>Office and seating</figcaption></figure>
   </div>
 </section>
 

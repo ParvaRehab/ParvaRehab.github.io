@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
+<html lang="fa" dir="rtl" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f5">
+  <meta name="theme-color" content="#191a16">
   <title>بازگشت به ورزش و ارتقای عملکرد در ساری | مرکز تخصصی حرکات اصلاحی پروا</title>
   <meta name="description" content="برنامه‌های تمرینی بازگشت به ورزش در پروا پس از آسیب ACL و منیسک، همراه با تمرین‌های پیشگیری از آسیب و آمادگی جسمانی.">
   <link rel="canonical" href="https://parvarehab.github.io/return-to-sport/">
@@ -16,6 +16,7 @@
   <meta property="og:url" content="https://parvarehab.github.io/return-to-sport/">
   <meta property="og:image" content="https://parvarehab.github.io/assets/parva-logo.jpg">
   <link rel="icon" href="/assets/parva-logo.jpg" type="image/jpeg">
+  <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body class="page-return-to-sport">
@@ -35,6 +36,11 @@
       </nav>
       <div class="header-actions">
         <a class="language-switch" href="/en/return-to-sport/" lang="en" hreflang="en">English</a>
+        <button class="theme-toggle" type="button" hidden
+          data-light-label="حالت روشن" data-dark-label="حالت تیره">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">حالت روشن</span>
+        </button>
         <details class="mobile-nav">
           <summary>منو</summary>
           <nav aria-label="منوی اصلی">
@@ -51,14 +57,16 @@
 
   <main id="content" tabindex="-1">
 
-<section class="wrap inner-hero">
-  <div class="inner-copy">
-    <p class="location-line">ساری، مازندران</p>
-    <h1>بازگشت به ورزش و ارتقای عملکرد</h1>
-    <p class="lead">پروا برای افرادی که پس از آسیب زانو یا سایر آسیب‌های ورزشی در مسیر بازگشت به تمرین هستند، برنامهٔ فردی طراحی می‌کند. آمادگی فعلی و نیازهای رشتهٔ شما مسیر تمرین را مشخص می‌کنند.</p>
-  </div>
-  <div class="inner-photo"><img src="/assets/photos/balance-training.webp" width="1050" height="1400" alt="تمرین تعادل روی صفحهٔ تعادلی در سالن پروا" fetchpriority="high"></div>
-</section>
+<div class="hero-shell">
+  <section class="wrap inner-hero">
+    <div class="inner-copy">
+      <p class="location-line">ساری، مازندران</p>
+      <h1>بازگشت به ورزش و ارتقای عملکرد</h1>
+      <p class="lead">پروا برای افرادی که پس از آسیب زانو یا سایر آسیب‌های ورزشی در مسیر بازگشت به تمرین هستند، برنامهٔ فردی طراحی می‌کند. آمادگی فعلی و نیازهای رشتهٔ شما مسیر تمرین را مشخص می‌کنند.</p>
+    </div>
+    <div class="inner-photo"><img class="site-photo" src="/assets/photos/balance-training.webp" width="1050" height="1400" alt="تمرین تعادل روی صفحهٔ تعادلی در سالن پروا" fetchpriority="high"></div>
+  </section>
+</div>
 <section class="wrap section">
   <div class="section-heading"><h2>مسیر بازگشت به تمرین</h2></div>
   <ol class="story-steps sport-steps">
@@ -68,7 +76,7 @@
   </ol>
 </section>
 <section class="wrap section feature" id="performance">
-  <div class="feature-photo"><img src="/assets/photos/training-equipment.webp" width="750" height="1000" alt="وزنه‌ها، توپ‌ها و وسایل تمرین در مرکز پروا" loading="lazy" decoding="async"></div>
+  <div class="feature-photo"><img class="site-photo" src="/assets/photos/training-equipment.webp" width="750" height="1000" alt="وزنه‌ها، توپ‌ها و وسایل تمرین در مرکز پروا" loading="lazy" decoding="async"></div>
   <div class="feature-copy">
     <h2>پیشگیری از آسیب و آمادگی ورزشی</h2>
     <p>تمرین‌های عملکردی پروا با توجه به هدف شما و نیازهای رشتهٔ ورزشی‌تان طراحی می‌شوند. برنامه‌ها می‌توانند بر توسعهٔ قدرت و تعادل، کنترل حرکت و آمادگی جسمانی تمرکز کنند.</p>

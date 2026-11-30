@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f5">
+  <meta name="theme-color" content="#191a16">
   <title>Return to sport and athletic performance in Sari | Parva</title>
   <meta name="description" content="Individual return-to-sport training after ACL and meniscus injuries, plus injury prevention and athletic conditioning in Sari.">
   <link rel="canonical" href="https://parvarehab.github.io/en/return-to-sport/">
@@ -16,6 +16,7 @@
   <meta property="og:url" content="https://parvarehab.github.io/en/return-to-sport/">
   <meta property="og:image" content="https://parvarehab.github.io/assets/parva-logo.jpg">
   <link rel="icon" href="/assets/parva-logo.jpg" type="image/jpeg">
+  <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body class="page-return-to-sport">
@@ -35,6 +36,11 @@
       </nav>
       <div class="header-actions">
         <a class="language-switch" href="/return-to-sport/" lang="fa" hreflang="fa">فارسی</a>
+        <button class="theme-toggle" type="button" hidden
+          data-light-label="Light mode" data-dark-label="Dark mode">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">Light mode</span>
+        </button>
         <details class="mobile-nav">
           <summary>Menu</summary>
           <nav aria-label="Main navigation">
@@ -51,14 +57,16 @@
 
   <main id="content" tabindex="-1">
 
-<section class="wrap inner-hero">
-  <div class="inner-copy">
-    <p class="location-line">Sari, Mazandaran</p>
-    <h1>Return to sport and performance</h1>
-    <p class="lead">Parva designs training programs for people working toward a return after a knee injury or other sports injury. Your current abilities and the demands of your sport guide how training progresses.</p>
-  </div>
-  <div class="inner-photo"><img src="/assets/photos/balance-training.webp" width="1050" height="1400" alt="Balance training on a balance disc at Parva" fetchpriority="high"></div>
-</section>
+<div class="hero-shell">
+  <section class="wrap inner-hero">
+    <div class="inner-copy">
+      <p class="location-line">Sari, Mazandaran</p>
+      <h1>Return to sport and performance</h1>
+      <p class="lead">Parva designs training programs for people working toward a return after a knee injury or other sports injury. Your current abilities and the demands of your sport guide how training progresses.</p>
+    </div>
+    <div class="inner-photo"><img class="site-photo" src="/assets/photos/balance-training.webp" width="1050" height="1400" alt="Balance training on a balance disc at Parva" fetchpriority="high"></div>
+  </section>
+</div>
 <section class="wrap section">
   <div class="section-heading"><h2>How return-to-sport training progresses</h2></div>
   <ol class="story-steps sport-steps">
@@ -68,7 +76,7 @@
   </ol>
 </section>
 <section class="wrap section feature" id="performance">
-  <div class="feature-photo"><img src="/assets/photos/training-equipment.webp" width="750" height="1000" alt="Weights, exercise balls and training equipment at Parva" loading="lazy" decoding="async"></div>
+  <div class="feature-photo"><img class="site-photo" src="/assets/photos/training-equipment.webp" width="750" height="1000" alt="Weights, exercise balls and training equipment at Parva" loading="lazy" decoding="async"></div>
   <div class="feature-copy">
     <h2>Injury prevention and athletic conditioning</h2>
     <p>Parva designs functional training around your goals and the demands of your sport. Programs may focus on developing strength and balance, improving movement control and building physical conditioning.</p>

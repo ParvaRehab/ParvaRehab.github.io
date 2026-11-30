@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f5">
+  <meta name="theme-color" content="#191a16">
   <title>Corrective exercise and return to sport in Sari | Parva</title>
   <meta name="description" content="Parva in Sari offers individualized corrective exercise, return-to-sport programs and physical conditioning.">
   <link rel="canonical" href="https://parvarehab.github.io/en/">
@@ -16,6 +16,7 @@
   <meta property="og:url" content="https://parvarehab.github.io/en/">
   <meta property="og:image" content="https://parvarehab.github.io/assets/parva-logo.jpg">
   <link rel="icon" href="/assets/parva-logo.jpg" type="image/jpeg">
+  <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body class="page-home">
@@ -35,6 +36,11 @@
       </nav>
       <div class="header-actions">
         <a class="language-switch" href="/" lang="fa" hreflang="fa">فارسی</a>
+        <button class="theme-toggle" type="button" hidden
+          data-light-label="Light mode" data-dark-label="Dark mode">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">Light mode</span>
+        </button>
         <details class="mobile-nav">
           <summary>Menu</summary>
           <nav aria-label="Main navigation">
@@ -50,41 +56,45 @@
   </header>
 
   <main id="content" tabindex="-1">
-<section class="wrap home-hero">
-  <div class="hero-copy">
-    <p class="location-line">Sari, Mazandaran</p>
-    <h1>Move better.<span>Build toward your return.</span></h1>
-    <p class="lead">Parva offers individualized corrective exercise and return-to-sport programs to help you improve how you move and prepare for the activities that matter to you.</p>
-    <div class="actions"><a class="button button-primary" href="tel:+989939118496">Call to book</a><a class="button button-outline" href="#services">Explore services</a></div>
+<section class="hero-shell">
+  <div class="wrap home-hero">
+    <div class="hero-copy">
+      <p class="location-line">Sari, Mazandaran</p>
+      <h1>Move better.<span>Return to sport.</span></h1>
+      <p class="lead">Parva offers individualized corrective exercise and return-to-sport programs to help you improve how you move and prepare for the activities that matter to you.</p>
+      <div class="actions"><a class="button button-primary" href="tel:+989939118496">Call to book</a><a class="button button-outline" href="#services">Explore services</a></div>
+    </div>
+    <figure class="hero-photo">
+      <img class="site-photo" src="/assets/photos/balance-training.webp" width="1050" height="1400" alt="Balance training on a balance disc at Parva" fetchpriority="high">
+      <figcaption>Parva’s training floor</figcaption>
+    </figure>
   </div>
-  <div class="hero-photo"><img src="/assets/photos/balance-training.webp" width="1050" height="1400" alt="Balance training on a balance disc at Parva" fetchpriority="high"></div>
-</section>
-
-<div class="wrap home-facts">
+  <div class="wrap home-facts">
 <dl class="facts">
   <div><dt>Bookings</dt><dd><a class="phone" href="tel:+989939118496"><bdi>+98 993 911 8496</bdi></a></dd></div>
   <div><dt>Opening hours</dt><dd>Daily, 9:00–19:00</dd></div>
   <div><dt>Address</dt><dd><a href="/en/contact/">Sari, Mazandaran</a></dd></div>
 </dl></div>
+</section>
 
 <section class="wrap section" id="services">
   <div class="section-heading"><h2>How we can help</h2><p>Your program is shaped around your current abilities, movement needs and goals.</p></div>
   <div class="service-grid">
       <article class="service-card">
         <a href="/en/corrective-exercise/">
-          <div class="card-photo"><img src="/assets/photos/movement-studio.webp" width="750" height="1000" alt="Mirror and movement wall inside the Parva training space" loading="lazy" decoding="async"></div>
+          <div class="card-photo"><img class="site-photo" src="/assets/photos/movement-studio.webp" width="750" height="1000" alt="Mirror and movement wall inside the Parva training space" loading="lazy" decoding="async"></div>
           <div class="card-copy"><h3>Corrective exercise</h3><p>Targeted exercise for movement needs associated with flat feet, scoliosis and knock knees.</p></div>
         </a>
       </article>
       <article class="service-card">
         <a href="/en/return-to-sport/">
-          <div class="card-photo"><img src="/assets/photos/training-equipment.webp" width="750" height="1000" alt="Weights, exercise balls and training equipment at Parva" loading="lazy" decoding="async"></div>
+          <div class="card-photo"><img class="site-photo" src="/assets/photos/training-equipment.webp" width="750" height="1000" alt="Weights, exercise balls and training equipment at Parva" loading="lazy" decoding="async"></div>
           <div class="card-copy"><h3>Return to sport</h3><p>Individual training for a gradual return after sports injuries such as ACL tears and meniscus injuries.</p></div>
         </a>
       </article>
       <article class="service-card">
         <a href="/en/return-to-sport/#performance">
-          <div class="card-photo"><img src="/assets/photos/training-space.webp" width="640" height="900" alt="Functional training area at Parva" loading="lazy" decoding="async"></div>
+          <div class="card-photo"><img class="site-photo" src="/assets/photos/training-space.webp" width="640" height="900" alt="Functional training area at Parva" loading="lazy" decoding="async"></div>
           <div class="card-copy"><h3>Injury prevention and performance</h3><p>Functional training to develop strength, balance and conditioning for the demands of your sport.</p></div>
         </a>
       </article>
@@ -92,7 +102,7 @@
 </section>
 
 <section class="wrap section feature">
-  <div class="feature-photo"><img src="/assets/photos/consultation-room.webp" width="675" height="900" alt="Parva’s consultation room with a desk and chairs" loading="lazy" decoding="async"></div>
+  <div class="feature-photo"><img class="site-photo" src="/assets/photos/consultation-room.webp" width="675" height="900" alt="Parva’s consultation room with a desk and chairs" loading="lazy" decoding="async"></div>
   <div class="feature-copy">
     <h2>Your first visit</h2>
     <p>A specialist discusses your injury history and goals, assesses your movement and functional limitations, and explains how your exercise program could begin.</p>

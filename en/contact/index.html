@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="en" dir="ltr" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f5">
+  <meta name="theme-color" content="#191a16">
   <title>Contact, appointments and directions | Parva</title>
   <meta name="description" content="Call Parva in Sari to make an appointment. First floor, Unit 1, Ariana Building, 20 Metri-ye Dovvom, Shahabi.">
   <link rel="canonical" href="https://parvarehab.github.io/en/contact/">
@@ -16,6 +16,7 @@
   <meta property="og:url" content="https://parvarehab.github.io/en/contact/">
   <meta property="og:image" content="https://parvarehab.github.io/assets/parva-logo.jpg">
   <link rel="icon" href="/assets/parva-logo.jpg" type="image/jpeg">
+  <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body class="page-contact">
@@ -35,6 +36,11 @@
       </nav>
       <div class="header-actions">
         <a class="language-switch" href="/contact/" lang="fa" hreflang="fa">فارسی</a>
+        <button class="theme-toggle" type="button" hidden
+          data-light-label="Light mode" data-dark-label="Dark mode">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">Light mode</span>
+        </button>
         <details class="mobile-nav">
           <summary>Menu</summary>
           <nav aria-label="Main navigation">
@@ -50,28 +56,29 @@
   </header>
 
   <main id="content" tabindex="-1">
-<section class="wrap contact-hero">
-  <div class="inner-copy">
-    <p class="location-line">Sari, Mazandaran</p>
-    <h1>Contact and directions</h1>
-    <p class="lead">Arrange an appointment with reception before visiting. The receptionist will ask for your name and the reason for your visit, then confirm your appointment.</p>
-    <div class="actions">
-      <a class="button button-primary" href="tel:+989939118496">Call to book</a>
-      <a class="button button-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=36.5610837%2C53.073291">Directions in Google Maps</a>
+<div class="hero-shell">
+  <section class="wrap contact-hero">
+    <div class="inner-copy">
+      <p class="location-line">Sari, Mazandaran</p>
+      <h1>Contact and directions</h1>
+      <p class="lead">Arrange an appointment with reception before visiting. The receptionist will ask for your name and the reason for your visit, then confirm your appointment.</p>
+      <div class="actions">
+        <a class="button button-primary" href="tel:+989939118496">Call to book</a>
+        <a class="button button-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=36.5610837%2C53.073291">Directions in Google Maps</a>
+      </div>
     </div>
-  </div>
-  <div class="contact-details">
+    <div class="contact-details">
 <dl class="facts">
   <div><dt>Bookings</dt><dd><a class="phone" href="tel:+989939118496"><bdi>+98 993 911 8496</bdi></a></dd></div>
   <div><dt>Opening hours</dt><dd>Daily, 9:00–19:00</dd></div>
   <div><dt>Address</dt><dd>Ariana Building, 20 Metri-ye Dovvom, Shahabi, Sari<br>First floor, Unit 1</dd></div>
 </dl></div>
-</section>
-<section class="wrap section">
+  </section>
+</div>
+<section class="wrap section entrance-section">
   <div class="section-heading"><h2>Finding the entrance</h2><p>Look for the Parva sign on the front of the building. The center is on the first floor and is reached by stairs. Parking is available nearby.</p></div>
-  <div class="entrance-gallery">
-    <figure><img src="/assets/photos/entrance-day.webp" width="1080" height="399" alt="Black and gold Parva sign on the building in daylight" loading="lazy" decoding="async"><figcaption>The Parva sign during the day</figcaption></figure>
-    <figure><img src="/assets/photos/entrance-night.webp" width="850" height="680" alt="Illuminated Parva sign on the building at night" loading="lazy" decoding="async"><figcaption>The building at night</figcaption></figure>
+  <div class="entrance-photo">
+    <figure><img class="site-photo" src="/assets/photos/entrance-night.webp" width="850" height="680" alt="Illuminated Parva sign on the front of the building" loading="lazy" decoding="async"><figcaption>Building exterior</figcaption></figure>
   </div>
 </section>
 <section class="wrap section contact-notes">

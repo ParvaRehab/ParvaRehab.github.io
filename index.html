@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
+<html lang="fa" dir="rtl" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f5">
+  <meta name="theme-color" content="#191a16">
   <title>حرکات اصلاحی و بازگشت به ورزش در ساری | مرکز تخصصی حرکات اصلاحی پروا</title>
   <meta name="description" content="مرکز تخصصی حرکات اصلاحی پروا در ساری. برنامه‌های فردی حرکات اصلاحی، بازگشت به ورزش پس از آسیب و آمادگی جسمانی.">
   <link rel="canonical" href="https://parvarehab.github.io/">
@@ -16,6 +16,7 @@
   <meta property="og:url" content="https://parvarehab.github.io/">
   <meta property="og:image" content="https://parvarehab.github.io/assets/parva-logo.jpg">
   <link rel="icon" href="/assets/parva-logo.jpg" type="image/jpeg">
+  <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body class="page-home">
@@ -35,6 +36,11 @@
       </nav>
       <div class="header-actions">
         <a class="language-switch" href="/en/" lang="en" hreflang="en">English</a>
+        <button class="theme-toggle" type="button" hidden
+          data-light-label="حالت روشن" data-dark-label="حالت تیره">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">حالت روشن</span>
+        </button>
         <details class="mobile-nav">
           <summary>منو</summary>
           <nav aria-label="منوی اصلی">
@@ -50,41 +56,45 @@
   </header>
 
   <main id="content" tabindex="-1">
-<section class="wrap home-hero">
-  <div class="hero-copy">
-    <p class="location-line">ساری، مازندران</p>
-    <h1>بهتر حرکت کنید.<span>آمادهٔ بازگشت به ورزش.</span></h1>
-    <p class="lead">در مرکز تخصصی حرکات اصلاحی پروا، بر اساس نیازها و هدف شما برای بهبود حرکت، بازگشت به ورزش و آمادگی جسمانی برنامهٔ تمرینی طراحی می‌کنیم.</p>
-    <div class="actions"><a class="button button-primary" href="tel:+989939118496">تماس برای نوبت</a><a class="button button-outline" href="#services">مشاهدهٔ خدمات</a></div>
+<section class="hero-shell">
+  <div class="wrap home-hero">
+    <div class="hero-copy">
+      <p class="location-line">ساری، مازندران</p>
+      <h1>حرکت بهتر<span>بازگشت به ورزش</span></h1>
+      <p class="lead">در مرکز تخصصی حرکات اصلاحی پروا، بر اساس نیازها و هدف شما برای بهبود حرکت، بازگشت به ورزش و آمادگی جسمانی برنامهٔ تمرینی طراحی می‌کنیم.</p>
+      <div class="actions"><a class="button button-primary" href="tel:+989939118496">تماس برای نوبت</a><a class="button button-outline" href="#services">مشاهدهٔ خدمات</a></div>
+    </div>
+    <figure class="hero-photo">
+      <img class="site-photo" src="/assets/photos/balance-training.webp" width="1050" height="1400" alt="تمرین تعادل روی صفحهٔ تعادلی در سالن پروا" fetchpriority="high">
+      <figcaption>سالن تمرین پروا</figcaption>
+    </figure>
   </div>
-  <div class="hero-photo"><img src="/assets/photos/balance-training.webp" width="1050" height="1400" alt="تمرین تعادل روی صفحهٔ تعادلی در سالن پروا" fetchpriority="high"></div>
-</section>
-
-<div class="wrap home-facts">
+  <div class="wrap home-facts">
 <dl class="facts">
   <div><dt>نوبت‌دهی</dt><dd><a class="phone" href="tel:+989939118496"><bdi>۰۹۹۳ ۹۱۱ ۸۴۹۶</bdi></a></dd></div>
   <div><dt>ساعت مراجعه</dt><dd>هر روز، ۹ تا ۱۹</dd></div>
   <div><dt>نشانی مرکز</dt><dd><a href="/contact/">ساری، مازندران</a></dd></div>
 </dl></div>
+</section>
 
 <section class="wrap section" id="services">
   <div class="section-heading"><h2>خدمات پروا</h2><p>برنامهٔ تمرینی با توجه به وضعیت فعلی، محدودیت‌های حرکتی و هدف شما طراحی می‌شود.</p></div>
   <div class="service-grid">
       <article class="service-card">
         <a href="/corrective-exercise/">
-          <div class="card-photo"><img src="/assets/photos/movement-studio.webp" width="750" height="1000" alt="آینه و دیوار فضای تمرین پروا" loading="lazy" decoding="async"></div>
+          <div class="card-photo"><img class="site-photo" src="/assets/photos/movement-studio.webp" width="750" height="1000" alt="آینه و دیوار فضای تمرین پروا" loading="lazy" decoding="async"></div>
           <div class="card-copy"><h3>حرکات اصلاحی</h3><p>تمرین‌های هدفمند برای بهبود کیفیت حرکت در شرایطی مانند کف پای صاف، اسکولیوز و زانوی ضربدری.</p></div>
         </a>
       </article>
       <article class="service-card">
         <a href="/return-to-sport/">
-          <div class="card-photo"><img src="/assets/photos/training-equipment.webp" width="750" height="1000" alt="وزنه‌ها، توپ‌ها و وسایل تمرین در مرکز پروا" loading="lazy" decoding="async"></div>
+          <div class="card-photo"><img class="site-photo" src="/assets/photos/training-equipment.webp" width="750" height="1000" alt="وزنه‌ها، توپ‌ها و وسایل تمرین در مرکز پروا" loading="lazy" decoding="async"></div>
           <div class="card-copy"><h3>بازگشت به ورزش</h3><p>برنامهٔ تدریجی برای بازیابی توان حرکتی پس از آسیب‌هایی مانند پارگی رباط صلیبی قدامی (ACL) و آسیب منیسک.</p></div>
         </a>
       </article>
       <article class="service-card">
         <a href="/return-to-sport/#performance">
-          <div class="card-photo"><img src="/assets/photos/training-space.webp" width="640" height="900" alt="فضای تمرین عملکردی در سالن پروا" loading="lazy" decoding="async"></div>
+          <div class="card-photo"><img class="site-photo" src="/assets/photos/training-space.webp" width="640" height="900" alt="فضای تمرین عملکردی در سالن پروا" loading="lazy" decoding="async"></div>
           <div class="card-copy"><h3>پیشگیری و ارتقای عملکرد</h3><p>تمرین‌های عملکردی برای توسعهٔ قدرت، تعادل و آمادگی متناسب با رشتهٔ ورزشی شما.</p></div>
         </a>
       </article>
@@ -92,7 +102,7 @@
 </section>
 
 <section class="wrap section feature">
-  <div class="feature-photo"><img src="/assets/photos/consultation-room.webp" width="675" height="900" alt="اتاق مشاوره با میز و صندلی" loading="lazy" decoding="async"></div>
+  <div class="feature-photo"><img class="site-photo" src="/assets/photos/consultation-room.webp" width="675" height="900" alt="اتاق مشاوره با میز و صندلی" loading="lazy" decoding="async"></div>
   <div class="feature-copy">
     <h2>در اولین جلسه چه می‌گذرد؟</h2>
     <p>متخصص ابتدا دربارهٔ سابقهٔ آسیب و هدف شما گفت‌وگو می‌کند. سپس حرکت و محدودیت‌های عملکردی شما را بررسی می‌کند و مسیر پیشنهادی تمرین را توضیح می‌دهد.</p>

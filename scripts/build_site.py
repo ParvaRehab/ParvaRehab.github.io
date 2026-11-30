@@ -18,7 +18,6 @@ PHOTOS = {
     "office": (675, 900),
     "taha-qasemi": (745, 1280),
     "javad-karimi": (729, 1280),
-    "entrance-day": (1080, 399),
     "entrance-night": (850, 680),
     "website-qr": (492, 492),
 }
@@ -32,9 +31,10 @@ def path(language, page):
 def photo(name, copy, *, eager=False):
     width, height = PHOTOS[name]
     extension = "png" if name == "website-qr" else "webp"
+    photo_class = ' class="site-photo"' if extension == "webp" else ""
     loading = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
     return (
-        f'<img src="/assets/photos/{name}.{extension}" width="{width}" height="{height}" '
+        f'<img{photo_class} src="/assets/photos/{name}.{extension}" width="{width}" height="{height}" '
         f'alt="{escape(copy["alt"][name])}" {loading}>'
     )
 
@@ -107,17 +107,21 @@ def home(language, copy):
       </article>""")
     visit = path(language, "corrective-exercise") + "#first-visit"
     return f"""
-<section class="wrap home-hero">
-  <div class="hero-copy">
-    <p class="location-line">{escape(copy["city"])}</p>
-    <h1>{title}<span>{accent}</span></h1>
-    <p class="lead">{escape(item["intro"])}</p>
-    <div class="actions">{call_button(copy)}{button("#services", copy["read_more"], "outline")}</div>
+<section class="hero-shell">
+  <div class="wrap home-hero">
+    <div class="hero-copy">
+      <p class="location-line">{escape(copy["city"])}</p>
+      <h1>{title}<span>{accent}</span></h1>
+      <p class="lead">{escape(item["intro"])}</p>
+      <div class="actions">{call_button(copy)}{button("#services", copy["read_more"], "outline")}</div>
+    </div>
+    <figure class="hero-photo">
+      {photo("balance-training", copy, eager=True)}
+      <figcaption>{escape(item["hero_caption"])}</figcaption>
+    </figure>
   </div>
-  <div class="hero-photo">{photo("balance-training", copy, eager=True)}</div>
+  <div class="wrap home-facts">{facts(copy, language)}</div>
 </section>
-
-<div class="wrap home-facts">{facts(copy, language)}</div>
 
 <section class="wrap section" id="services">
   {section_heading(item["services_heading"], item["services_intro"])}
@@ -138,14 +142,16 @@ def home(language, copy):
 
 def page_intro(item, image, copy):
     return f"""
-<section class="wrap inner-hero">
-  <div class="inner-copy">
-    <p class="location-line">{escape(copy["city"])}</p>
-    <h1>{escape(item["heading"])}</h1>
-    <p class="lead">{escape(item["intro"])}</p>
-  </div>
-  <div class="inner-photo">{photo(image, copy, eager=True)}</div>
-</section>"""
+<div class="hero-shell">
+  <section class="wrap inner-hero">
+    <div class="inner-copy">
+      <p class="location-line">{escape(copy["city"])}</p>
+      <h1>{escape(item["heading"])}</h1>
+      <p class="lead">{escape(item["intro"])}</p>
+    </div>
+    <div class="inner-photo">{photo(image, copy, eager=True)}</div>
+  </section>
+</div>"""
 
 
 def story_steps(steps):
@@ -241,26 +247,25 @@ def about(language, copy):
 
 def contact(language, copy):
     item = copy["contact"]
-    entrance = "\n".join(
-        f"    {figure(name, caption, copy)}" for name, caption in item["entrance_photos"]
-    )
     return f"""
-<section class="wrap contact-hero">
-  <div class="inner-copy">
-    <p class="location-line">{escape(copy["city"])}</p>
-    <h1>{escape(item["heading"])}</h1>
-    <p class="lead">{escape(item["intro"])}</p>
-    <div class="actions">
-      {call_button(copy)}
-      {button(DIRECTIONS, copy["directions"], "outline")}
+<div class="hero-shell">
+  <section class="wrap contact-hero">
+    <div class="inner-copy">
+      <p class="location-line">{escape(copy["city"])}</p>
+      <h1>{escape(item["heading"])}</h1>
+      <p class="lead">{escape(item["intro"])}</p>
+      <div class="actions">
+        {call_button(copy)}
+        {button(DIRECTIONS, copy["directions"], "outline")}
+      </div>
     </div>
-  </div>
-  <div class="contact-details">{facts(copy, language, full_address=True)}</div>
-</section>
-<section class="wrap section">
+    <div class="contact-details">{facts(copy, language, full_address=True)}</div>
+  </section>
+</div>
+<section class="wrap section entrance-section">
   {section_heading(item["entrance_title"], item["entrance_text"])}
-  <div class="entrance-gallery">
-{entrance}
+  <div class="entrance-photo">
+    {figure("entrance-night", item["entrance_caption"], copy)}
   </div>
 </section>
 <section class="wrap section contact-notes">
@@ -301,11 +306,11 @@ def render_page(language, page):
         f'hreflang="{other}">{switch_label}</a>'
     )
     return f"""<!doctype html>
-<html lang="{language}" dir="{direction}">
+<html lang="{language}" dir="{direction}" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f5">
+  <meta name="theme-color" content="#191a16">
   <title>{title}</title>
   <meta name="description" content="{description}">
   <link rel="canonical" href="{current_url}">
@@ -318,6 +323,7 @@ def render_page(language, page):
   <meta property="og:url" content="{current_url}">
   <meta property="og:image" content="{SITE_URL}/assets/parva-logo.jpg">
   <link rel="icon" href="/assets/parva-logo.jpg" type="image/jpeg">
+  <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body class="page-{page}">
@@ -333,6 +339,11 @@ def render_page(language, page):
       </nav>
       <div class="header-actions">
         {language_switch}
+        <button class="theme-toggle" type="button" hidden
+          data-light-label="{escape(copy["light_theme"])}" data-dark-label="{escape(copy["dark_theme"])}">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">{escape(copy["light_theme"])}</span>
+        </button>
         <details class="mobile-nav">
           <summary>{escape(copy["menu"])}</summary>
           <nav aria-label="{escape(copy["navigation"])}">

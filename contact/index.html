@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
+<html lang="fa" dir="rtl" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf9f5">
+  <meta name="theme-color" content="#191a16">
   <title>تماس، نوبت‌دهی و مسیریابی | مرکز تخصصی حرکات اصلاحی پروا</title>
   <meta name="description" content="برای نوبت پروا با پذیرش تماس بگیرید. ساری، شهابی، ۲۰ متری دوم، ساختمان آریانا، طبقهٔ ۱، واحد ۱.">
   <link rel="canonical" href="https://parvarehab.github.io/contact/">
@@ -16,6 +16,7 @@
   <meta property="og:url" content="https://parvarehab.github.io/contact/">
   <meta property="og:image" content="https://parvarehab.github.io/assets/parva-logo.jpg">
   <link rel="icon" href="/assets/parva-logo.jpg" type="image/jpeg">
+  <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body class="page-contact">
@@ -35,6 +36,11 @@
       </nav>
       <div class="header-actions">
         <a class="language-switch" href="/en/contact/" lang="en" hreflang="en">English</a>
+        <button class="theme-toggle" type="button" hidden
+          data-light-label="حالت روشن" data-dark-label="حالت تیره">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">حالت روشن</span>
+        </button>
         <details class="mobile-nav">
           <summary>منو</summary>
           <nav aria-label="منوی اصلی">
@@ -50,28 +56,29 @@
   </header>
 
   <main id="content" tabindex="-1">
-<section class="wrap contact-hero">
-  <div class="inner-copy">
-    <p class="location-line">ساری، مازندران</p>
-    <h1>تماس و مسیریابی</h1>
-    <p class="lead">برای دریافت نوبت، پیش از مراجعه با پذیرش پروا هماهنگ کنید. پذیرش پس از دریافت نام و علت مراجعه، نوبت را تأیید می‌کند.</p>
-    <div class="actions">
-      <a class="button button-primary" href="tel:+989939118496">تماس برای نوبت</a>
-      <a class="button button-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=36.5610837%2C53.073291">مسیریابی با گوگل‌مپ</a>
+<div class="hero-shell">
+  <section class="wrap contact-hero">
+    <div class="inner-copy">
+      <p class="location-line">ساری، مازندران</p>
+      <h1>تماس و مسیریابی</h1>
+      <p class="lead">برای دریافت نوبت، پیش از مراجعه با پذیرش پروا هماهنگ کنید. پذیرش پس از دریافت نام و علت مراجعه، نوبت را تأیید می‌کند.</p>
+      <div class="actions">
+        <a class="button button-primary" href="tel:+989939118496">تماس برای نوبت</a>
+        <a class="button button-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=36.5610837%2C53.073291">مسیریابی با گوگل‌مپ</a>
+      </div>
     </div>
-  </div>
-  <div class="contact-details">
+    <div class="contact-details">
 <dl class="facts">
   <div><dt>نوبت‌دهی</dt><dd><a class="phone" href="tel:+989939118496"><bdi>۰۹۹۳ ۹۱۱ ۸۴۹۶</bdi></a></dd></div>
   <div><dt>ساعت مراجعه</dt><dd>هر روز، ۹ تا ۱۹</dd></div>
   <div><dt>نشانی مرکز</dt><dd>ساری، شهابی، ۲۰ متری دوم، ساختمان آریانا<br>طبقهٔ ۱، واحد ۱</dd></div>
 </dl></div>
-</section>
-<section class="wrap section">
+  </section>
+</div>
+<section class="wrap section entrance-section">
   <div class="section-heading"><h2>ورودی مرکز را پیدا کنید</h2><p>تابلوی پروا روی نمای ساختمان نصب شده است. مرکز در طبقهٔ اول قرار دارد و مسیر دسترسی از راه پله است. امکان پارک در نزدیکی ساختمان وجود دارد.</p></div>
-  <div class="entrance-gallery">
-    <figure><img src="/assets/photos/entrance-day.webp" width="1080" height="399" alt="تابلوی طلایی و مشکی پروا روی ساختمان در روشنایی روز" loading="lazy" decoding="async"><figcaption>تابلوی پروا در روز</figcaption></figure>
-    <figure><img src="/assets/photos/entrance-night.webp" width="850" height="680" alt="تابلوی روشن پروا بالای نمای ساختمان در شب" loading="lazy" decoding="async"><figcaption>نمای ساختمان در شب</figcaption></figure>
+  <div class="entrance-photo">
+    <figure><img class="site-photo" src="/assets/photos/entrance-night.webp" width="850" height="680" alt="تابلوی روشن پروا بالای نمای ساختمان" loading="lazy" decoding="async"><figcaption>نمای ساختمان</figcaption></figure>
   </div>
 </section>
 <section class="wrap section contact-notes">
