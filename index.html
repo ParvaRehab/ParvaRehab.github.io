@@ -27,10 +27,18 @@
       background: #ffffff;
       max-width: 640px;
       width: 100%;
-      padding: 48px 36px;
+      padding: 36px clamp(20px, 5vw, 36px);
       border-radius: 16px;
       box-shadow: 0 12px 32px rgba(31, 45, 42, 0.08);
       text-align: center;
+    }
+    .logo {
+      display: block;
+      width: 208px;
+      max-width: 100%;
+      height: auto;
+      margin: 0 auto 20px;
+      border-radius: 12px;
     }
     .badge {
       display: inline-block;
@@ -79,6 +87,7 @@
 </head>
 <body>
   <main class="card">
+    <img class="logo" src="assets/parva-logo.jpg" width="1254" height="1254" alt="Parva — Sports injury and corrective exercises" />
     <span class="badge">Coming Soon • به‌زودی</span>
     <h1>Parva Corrective Exercise &amp; Rehabilitation Center</h1>
     <p>
