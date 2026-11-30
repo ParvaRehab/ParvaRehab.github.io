@@ -8,19 +8,23 @@ from site_content import BOOKING_PHONE, CONTENT, DIRECTIONS, PAGES, SITE_URL
 
 ROOT = Path(__file__).resolve().parents[1]
 PHOTOS = {
-    "balance-training": (1050, 1400),
-    "movement-studio": (750, 1000),
-    "training-equipment": (750, 1000),
-    "training-floor": (675, 900),
-    "training-studio": (877, 1150),
-    "training-space": (640, 900),
-    "consultation-room": (675, 900),
-    "office": (675, 900),
+    "balance-training": (1480, 1973),
+    "movement-studio": (1320, 1760),
+    "training-equipment": (1320, 1760),
+    "training-floor": (1240, 1653),
+    "training-studio": (1420, 1862),
+    "training-space": (1240, 1745),
+    "consultation-room": (1240, 1653),
+    "office": (1240, 1653),
     "taha-qasemi": (745, 1280),
     "javad-karimi": (729, 1280),
-    "entrance-night": (850, 680),
+    "entrance-night": (1280, 1024),
     "website-qr": (492, 492),
 }
+HERO_PHOTO_SIZES = "(max-width: 680px) calc(100vw - 32px), (max-width: 1280px) 47vw, 625px"
+SERVICE_PHOTO_SIZES = "(max-width: 680px) calc(100vw - 32px), (max-width: 1280px) 31vw, 400px"
+GALLERY_PHOTO_SIZES = "(max-width: 680px) 47vw, (max-width: 1280px) 31vw, 400px"
+ENTRANCE_PHOTO_SIZES = "(max-width: 680px) calc(100vw - 32px), (max-width: 1280px) 54vw, 690px"
 
 
 def path(language, page):
@@ -28,13 +32,17 @@ def path(language, page):
     return prefix if page == "home" else f"{prefix}{page}/"
 
 
-def photo(name, copy, *, eager=False):
+def photo(name, copy, *, eager=False, sizes=HERO_PHOTO_SIZES):
     width, height = PHOTOS[name]
     extension = "png" if name == "website-qr" else "webp"
-    photo_class = ' class="site-photo"' if extension == "webp" else ""
+    source = f"/assets/photos/{name}.{extension}"
+    preview = f"{name}-720.webp"
+    responsive = ""
+    if (ROOT / "assets" / "photos" / preview).is_file():
+        responsive = f' srcset="/assets/photos/{preview} 720w, {source} {width}w" sizes="{sizes}"'
     loading = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
     return (
-        f'<img{photo_class} src="/assets/photos/{name}.{extension}" width="{width}" height="{height}" '
+        f'<img src="{source}"{responsive} width="{width}" height="{height}" '
         f'alt="{escape(copy["alt"][name])}" {loading}>'
     )
 
@@ -64,8 +72,8 @@ def section_heading(title, description=""):
     return f'<div class="section-heading"><h2>{escape(title)}</h2>{intro}</div>'
 
 
-def figure(name, caption, copy):
-    return f"<figure>{photo(name, copy)}<figcaption>{escape(caption)}</figcaption></figure>"
+def figure(name, caption, copy, *, sizes):
+    return f"<figure>{photo(name, copy, sizes=sizes)}<figcaption>{escape(caption)}</figcaption></figure>"
 
 
 def next_visit(copy):
@@ -101,7 +109,7 @@ def home(language, copy):
         service_cards.append(f"""
       <article class="service-card">
         <a href="{href}">
-          <div class="card-photo">{photo(image, copy)}</div>
+          <div class="card-photo">{photo(image, copy, sizes=SERVICE_PHOTO_SIZES)}</div>
           <div class="card-copy"><h3>{escape(name)}</h3><p>{escape(description)}</p></div>
         </a>
       </article>""")
@@ -227,7 +235,10 @@ def about(language, copy):
     </article>"""
         for name, title, image in item["team"]
     )
-    gallery = "\n".join(f"    {figure(name, caption, copy)}" for name, caption in item["space"])
+    gallery = "\n".join(
+        f"    {figure(name, caption, copy, sizes=GALLERY_PHOTO_SIZES)}"
+        for name, caption in item["space"]
+    )
     return f"""
 {page_intro(item, "training-studio", copy)}
 <section class="wrap section">
@@ -265,7 +276,7 @@ def contact(language, copy):
 <section class="wrap section entrance-section">
   {section_heading(item["entrance_title"], item["entrance_text"])}
   <div class="entrance-photo">
-    {figure("entrance-night", item["entrance_caption"], copy)}
+    {figure("entrance-night", item["entrance_caption"], copy, sizes=ENTRANCE_PHOTO_SIZES)}
   </div>
 </section>
 <section class="wrap section contact-notes">
@@ -322,7 +333,8 @@ def render_page(language, page):
   <meta property="og:description" content="{description}">
   <meta property="og:url" content="{current_url}">
   <meta property="og:image" content="{SITE_URL}/assets/parva-logo.jpg">
-  <link rel="icon" href="/assets/parva-logo.jpg" type="image/jpeg">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64" type="image/x-icon">
+  <link rel="apple-touch-icon" href="/assets/parva-icon.png" sizes="180x180">
   <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/styles.css">
 </head>

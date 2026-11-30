@@ -558,10 +558,6 @@ img { display: block; max-width: 100%; height: auto; }
 .entrance-section .section-heading { margin-block-end: 0; }
 .entrance-photo img { height: auto; }
 
-.site-photo { filter: brightness(1.05) contrast(1.035) saturate(0.94); }
-.profile-photo img { filter: brightness(1.035) contrast(1.055) saturate(0.92); }
-.entrance-photo img { filter: brightness(1.1) contrast(1.02) saturate(0.94); }
-
 figcaption {
   padding: 10px 15px;
   color: var(--muted);
