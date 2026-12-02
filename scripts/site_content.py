@@ -3,6 +3,8 @@
 PAGES = ("home", "corrective-exercise", "return-to-sport", "about", "contact")
 BOOKING_PHONE = "+989939118496"
 DIRECTIONS = "https://www.google.com/maps/dir/?api=1&destination=36.5610837%2C53.073291"
+INSTAGRAM_HANDLE = "parva.rehab"
+INSTAGRAM_URL = f"https://www.instagram.com/{INSTAGRAM_HANDLE}/"
 SITE_URL = "https://parvarehab.github.io"
 
 CONTENT = {
@@ -26,6 +28,7 @@ CONTENT = {
         "opening_hours": "ساعت مراجعه",
         "appointment": "نوبت‌دهی",
         "location": "نشانی مرکز",
+        "instagram": "اینستاگرام",
         "next_title": "برای شروع، با پذیرش پروا تماس بگیرید.",
         "next_text": "برای انتخاب خدمت مناسب، هماهنگی جلسهٔ اول یا پرسیدن هزینه‌ها با پذیرش در تماس باشید.",
         "nav": ("خانه", "حرکات اصلاحی", "بازگشت به ورزش", "دربارهٔ پروا", "تماس"),
@@ -152,6 +155,7 @@ CONTENT = {
         "opening_hours": "Opening hours",
         "appointment": "Bookings",
         "location": "Address",
+        "instagram": "Instagram",
         "next_title": "Ready to book your first visit?",
         "next_text": "Call reception to discuss the right service, schedule your first visit or ask about fees.",
         "nav": ("Home", "Corrective exercise", "Return to sport", "About", "Contact"),

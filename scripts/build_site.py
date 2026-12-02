@@ -3,7 +3,15 @@
 from html import escape
 from pathlib import Path
 
-from site_content import BOOKING_PHONE, CONTENT, DIRECTIONS, PAGES, SITE_URL
+from site_content import (
+    BOOKING_PHONE,
+    CONTENT,
+    DIRECTIONS,
+    INSTAGRAM_HANDLE,
+    INSTAGRAM_URL,
+    PAGES,
+    SITE_URL,
+)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -92,11 +100,17 @@ def facts(copy, language, *, full_address=False):
     location = address if full_address else (
         f'<a href="{path(language, "contact")}">{escape(copy["city"])}</a>'
     )
+    instagram = ""
+    if full_address:
+        instagram = (
+            f'\n  <div><dt>{escape(copy["instagram"])}</dt><dd>'
+            f'<a href="{escape(INSTAGRAM_URL)}"><bdi dir="ltr">@{escape(INSTAGRAM_HANDLE)}</bdi></a></dd></div>'
+        )
     return f"""
 <dl class="facts">
   <div><dt>{escape(copy["appointment"])}</dt><dd>{phone_link(copy)}</dd></div>
   <div><dt>{escape(copy["opening_hours"])}</dt><dd>{escape(copy["hours"])}</dd></div>
-  <div><dt>{escape(copy["location"])}</dt><dd>{location}</dd></div>
+  <div><dt>{escape(copy["location"])}</dt><dd>{location}</dd></div>{instagram}
 </dl>"""
 
 
